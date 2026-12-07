@@ -13,8 +13,8 @@
 
   "meta": {
     "title": "Maunon oma aapinen – Kulttuurikeskus Caisa 30.1.–7.2.2027",
-    "description": "Musta tragikomedia Andrus Kivirähkin näytelmän pohjalta. Simba Siim Maaten. Kulttuurikeskus Caisa, Helsinki 30.1.–7.2.2027 – viroksi, suomeksi ja englanniksi.",
-    "ogTitle": "Maunon oma aapinen – musta tragikomedia",
+    "description": "Tragikoominen monologi Andrus Kivirähkin näytelmän pohjalta. Simba Siim Maaten. Kulttuurikeskus Caisa, Helsinki 30.1.–7.2.2027 – viroksi, suomeksi ja englanniksi.",
+    "ogTitle": "Maunon oma aapinen – tragikoominen monologi",
     "ogImageAlt": "Maunon oma aapinen. Simba Siim Maaten Maunona aapinen kädessään. Kulttuurikeskus Caisa 30.1.–7.2.2027."
   },
 
@@ -38,7 +38,7 @@
   },
 
   "hero": {
-    "genre": "Musta tragikomedia",
+    "genre": "Tragikoominen monologi",
     "basedOn": "Perustuu Andrus Kivirähkin näytelmään *[et:Aabitsa kukk]*",
     "teaser": "Mauno jäi luokalleen. Sitten yhteiskunnan katveeseen. Kunnes Pauli-setä keksi hänelle käyttöä.",
     "dates": "30.1.–7.2.2027",

@@ -13,8 +13,8 @@
 
   "meta": {
     "title": "ABC Book – Cultural Centre Caisa, 30 Jan – 7 Feb 2027",
-    "description": "A dark tragicomedy based on Andrus Kivirähk's play. Simba Siim Maaten. Cultural Centre Caisa, Helsinki, 30 January – 7 February 2027, in Estonian, Finnish and English.",
-    "ogTitle": "ABC Book – a dark tragicomedy",
+    "description": "A tragicomic monologue based on Andrus Kivirähk's play. Simba Siim Maaten. Cultural Centre Caisa, Helsinki, 30 January – 7 February 2027, in Estonian, Finnish and English.",
+    "ogTitle": "ABC Book – a tragicomic monologue",
     "ogImageAlt": "ABC Book. Simba Siim Maaten as Mauno, holding an ABC book. Cultural Centre Caisa, 30 January – 7 February 2027."
   },
 
@@ -38,7 +38,7 @@
   },
 
   "hero": {
-    "genre": "Dark tragicomedy",
+    "genre": "Tragicomic monologue",
     "basedOn": "Based on the play *[et:Aabitsa kukk]* by Andrus Kivirähk",
     "teaser": "Mauno has always been held back, and he is happy for it. He has his ABC Book and Uncle Paul, who found use for him.",
     "dates": "30 January – 7 February 2027",

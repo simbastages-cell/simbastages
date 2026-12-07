@@ -14,8 +14,8 @@
 
   "meta": {
     "title": "Aabitsa kukk – Kultuurikeskus Caisa 30.1.–7.2.2027",
-    "description": "Must tragikomöödia Andrus Kivirähki näidendi põhjal. Simba Siim Maaten. Kultuurikeskus Caisa, Helsingi, 30.1.–7.2.2027 – eesti, soome ja inglise keeles.",
-    "ogTitle": "Aabitsa kukk – must tragikomöödia",
+    "description": "Tragikoomiline monoloog Andrus Kivirähki näidendi põhjal. Simba Siim Maaten. Kultuurikeskus Caisa, Helsingi, 30.1.–7.2.2027 – eesti, soome ja inglise keeles.",
+    "ogTitle": "Aabitsa kukk – tragikoomiline monoloog",
     "ogImageAlt": "Aabitsa kukk. Simba Siim Maaten Maunona, aabits käes. Kultuurikeskus Caisa 30.1.–7.2.2027."
   },
 
@@ -39,7 +39,7 @@
   },
 
   "hero": {
-    "genre": "Must tragikomöödia",
+    "genre": "Tragikoomiline monoloog",
     "basedOn": "Andrus Kivirähki samanimelise näidendi põhjal",
     "teaser": "Mauno jäi igaveseks istuma ja see istub talle hästi. Tal on oma aabits ja onu Paul, kes leidis talle linnas tööd.",
     "dates": "30.1.–7.2.2027",

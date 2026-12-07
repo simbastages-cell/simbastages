@@ -1,6 +1,6 @@
 # Aabitsa kukk · Maunon oma aapinen · ABC Book
 
-Website for the dark tragicomedy by **Simba Siim Maaten**, based on Andrus Kivirähk's play
+Website for the tragicomic monologue by **Simba Siim Maaten**, based on Andrus Kivirähk's play
 *Aabitsa kukk*, at Kulttuurikeskus Caisa, Helsinki, 30 January – 7 February 2027.
 
 - Three language routes: `/et/`, `/fi/`, `/en/` (the root address opens the Finnish page)
