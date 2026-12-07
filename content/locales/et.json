@@ -1,0 +1,163 @@
+{
+  "_notes": [
+    "Estonian texts. hero.teaser and about.lead are the approved promotional texts: do not edit without approval.",
+    "about.more and background.paragraphs come from the Caisa marketing form (autumn 2026); only the quotation marks were changed to Estonian „…“.",
+    "info.content: the Caisa form said 'viiteid seksuaalsele väärkohtlemisele' (sexual abuse); the production brief says sexual voyeurism, so this reads 'seksuaalsele piilumisele'. Confirm which is correct.",
+    "Inline markup: *text* = italic, [fi:text] = text in another language (sets lang for screen readers)."
+  ],
+
+  "lang": "et",
+  "locale": "et_EE",
+  "code": "ET",
+  "name": "Eesti",
+  "inLang": { "et": "eesti keeles", "fi": "soome keeles", "en": "inglise keeles" },
+
+  "meta": {
+    "title": "Aabitsa kukk – Kultuurikeskus Caisa 30.1.–7.2.2027",
+    "description": "Must tragikomöödia Andrus Kivirähki näidendi põhjal. Simba Siim Maaten. Kultuurikeskus Caisa, Helsingi, 30.1.–7.2.2027 – eesti, soome ja inglise keeles.",
+    "ogTitle": "Aabitsa kukk – must tragikomöödia",
+    "ogImageAlt": "Aabitsa kukk. Simba Siim Maaten Maunona, aabits käes. Kultuurikeskus Caisa 30.1.–7.2.2027."
+  },
+
+  "ui": {
+    "skip": "Liigu sisu juurde",
+    "langNav": "Keel",
+    "langCurrent": "praegune keel",
+    "headerTickets": "Piletid",
+    "home": "Lehe algusesse"
+  },
+
+  "dates": {
+    "weekdays": ["pühapäev", "esmaspäev", "teisipäev", "kolmapäev", "neljapäev", "reede", "laupäev"],
+    "months": ["jaanuar", "veebruar", "märts", "aprill", "mai", "juuni", "juuli", "august", "september", "oktoober", "november", "detsember"],
+    "monthsShort": ["jaan", "veebr", "märts", "apr", "mai", "juuni", "juuli", "aug", "sept", "okt", "nov", "dets"],
+    "long": "{d}. {month} {y}",
+    "time": "kell {h}.{m}",
+    "short": "{d}. {mon}",
+    "range": "{d1}.–{d2}. {mon}",
+    "join": " ja "
+  },
+
+  "hero": {
+    "genre": "Must tragikomöödia",
+    "basedOn": "Andrus Kivirähki samanimelise näidendi põhjal",
+    "teaser": "Mauno jäi igaveseks istuma ja see istub talle hästi. Tal on oma aabits ja onu Paul, kes leidis talle linnas tööd.",
+    "dates": "30.1.–7.2.2027",
+    "venue": "Kultuurikeskus Caisa, Helsingi",
+    "creditLabel": "Lavastaja ja näitleja",
+    "cta": "Osta piletid",
+    "languagesIntro": "Kolm keeleversiooni eri päevadel",
+    "photoCredit": "Foto: Kevin Buy",
+    "photoAlt": "Simba Siim Maaten Maunona hämaras köögis, seljas valge dressipluus. Tal on käes sinine aabits, mille kaanel on kukk, ja ta piilub umbusklikult kõrvale."
+  },
+
+  "tickets": {
+    "letter": "A",
+    "heading": "Etendused ja piletid",
+    "intro": "Etendus on laval kolmes keeles eri päevadel. Vali keel ja kuupäev – piletid ostad Lippu.fi lehelt.",
+    "filterLegend": "Näita etendusi keele järgi",
+    "all": "Kõik",
+    "buy": "Osta piletid",
+    "buyHidden": "{title}, {weekday} {date} {time}, Lippu.fi",
+    "premiere": "Esietendus Soomes",
+    "soldout": "Välja müüdud",
+    "cancelled": "Ära jäetud",
+    "past": "Etendus on toimunud",
+    "sharedNote": "Pileteid müüb Lippu.fi. Nupp avab lehe, kus on müügil kõik etendused: vali seal sama kuupäev ja kellaaeg. Lippu.fi lehel on lavastuse nimi „{listing}“.",
+    "liveAll": "Näidatakse kõiki {n} etendust.",
+    "liveOne": "Näidatakse {n} etendust {lang}.",
+    "venueNote": "Kõik etendused: Kultuurikeskus Caisa, Kaikukatu 4, Helsingi. Kestus umbes 90 minutit."
+  },
+
+  "about": {
+    "letter": "B",
+    "heading": "Etendusest",
+    "lead": "Seega on 42-aastasel Maunol onu, keda ta usaldab ning tema korteris on aken maailma. Andrus Kivirähki näidendil põhinev musta huumoriga tragikomöödia inimesest, kes peab olema vajalik.",
+    "question": "Kelle üle me siin tegelikult naerame?",
+    "moreLabel": "Loe pikemalt",
+    "more": [
+      "„Aabitsa kukk“ on tragikoomiline monoloog Maunost. Mauno on 42-aastane ja tal on oma kodu, aabits ning aken maailma. Ta on käinud koolis, teinud tööd ja püüdnud elada nii, nagu talle on õpetatud. Ometi tundub, nagu oleks ta ühiskonnast välja arvatud. Kool jäi „pooleli“, töö sai otsa ja pärast vanaema surma oli Mauno päris üksi.",
+      "Kuid Mauno ei ole õnnetu. Tal on aabits, milles üldse lora ei aeta, see, mis kirjas on, see on tõsi kah. Tal on aken, mille kaudu saab jälgida naabrite elu. Ja mis kõige tähtsam – tal on onu Paul, kes teab, kuidas maailm toimib.",
+      "Onu Paul andis Maunole ülesandeks jälgida oma naabreid ja raporteerida onule nende käimistest. Lõpuks ometi on Mauno kellelegi kasulik. „Me oleme vaesed mehed, me peame teineteist aitama,“ ütleb onu Paul. Ja Maunol pole mingit põhjust temas kahelda.",
+      "Andrus Kivirähki samanimelisel näidendil põhinev „Aabitsa kukk“ on musta huumoriga vürtsitatud tragikomöödia täiskasvanust, kes jäi igaveseks istuma ja kõikide süsteemi hammasrataste vahele. Siim Maateni (hüüdnimega Simba) tõlgendus heidab valgust tõrjutusele ja nähtamatuks jäämisele, uurides kuuluvuse ja aktsepteerituse võimalikkust keele ning migratsiooni vaatenurgast.",
+      "Mauno jutt on lõbus, vahel absurdne ja järk-järgult üha süngem. Kelle üle me siin tegelikult naerame? Ning mis juhtub inimesega, kes muutub teistele nähtavaks alles siis, kui teda saab – kasutada?"
+    ],
+    "gazeAlts": [
+      "Mauno vaatab rääkides üles kõrvale, suletud aabits käes.",
+      "Mauno vaatab otse vaataja poole, avatud aabits süles.",
+      "Mauno heidab murelikult pilgu kõrvale, aabits süles."
+    ]
+  },
+
+  "background": {
+    "letter": "C",
+    "heading": "Miks Mauno?",
+    "kicker": "Simba Siim Maaten",
+    "pullIndex": 2,
+    "paragraphs": [
+      "Olen kandnud Mauno lugu endaga kaasas sellest ajast peale, kui Eestist ära kolisin.",
+      "Eri paigus üle maailma elades ja reisides olen kogenud, et inimeste pikaajaline suhestumine minusse toetub eelarvamustele. Kahjuks tundub see eelarvamus olevat jääv nähtus: mind asetatakse kindlasse raami, millest ei vabasta ei aeg ega lähedus.",
+      "Olen üks Maunodest.",
+      "Minu enda igatsus olla nähtud viis mind tagasi Andrus Kivirähki näidendi „Aabitsa kukk“ juurde. Tahtsin vaadata seda uuesti tänasest vaatenurgast ning kohandada lugu oma praegusesse elukeskkonda Soomes.",
+      "Mind huvitab, kuidas inimene võib jääda ühiskonnas märkamatuks ja kui kergesti nähakse teises inimeses vaid seda, mida näha tahetakse. Mauno loos on ka oluline vastuolu: inimest, keda ühiskond ei näe, võib märgata just see, kes tahab teda ära kasutada.",
+      "Lavale jõuab kolm eri lavastust: eesti, inglise ja soome keeles, sest iga keel sünnitab teistsuguse lavateose. See on kunstiline uurimus sellest, kuidas keel kujundab inimest ennast, muudab tema suhet ümbritsevaga ning määrab, kelle häält kuulatakse.",
+      "Igatsen maailma, kus oleks rohkem aega üksteisega kohtuda. Aega kuulata, enne kui arvamused faktideks kuulutatakse. Aega näha teist inimest sellisena, nagu ta on, mitte sellisena, nagu teda ette kujutatakse.",
+      "Loodan, et õpiksime üksteist tõeliselt nägema."
+    ],
+    "signature": "– Siim Maaten, inimestele lihtsalt Simba, eestikeelsetele ka Siim"
+  },
+
+  "team": {
+    "letter": "D",
+    "heading": "Loominguline meeskond",
+    "roles": {
+      "author": "Näidendi autor",
+      "director": "Lavastaja ja näitleja",
+      "translatorFi": "Soomekeelne tõlge",
+      "translatorEn": "Ingliskeelne tõlge",
+      "setDesigner": "Lavastuskunstnik",
+      "photographer": "Fotograaf",
+      "producer": "Produtsent"
+    },
+    "production": "Tootmine",
+    "partners": "Partnerid",
+    "collaboration": "Koostöös",
+    "collaborationText": "Helsingi linn / Kultuurikeskus Caisa"
+  },
+
+  "info": {
+    "letter": "E",
+    "heading": "Praktiline info",
+    "venueLabel": "Toimumiskoht",
+    "directions": "Teekonnajuhised (Google Maps)",
+    "venueSite": "Caisa koduleht",
+    "durationLabel": "Kestus",
+    "duration": "Umbes 90 minutit. Vaheaega ei ole plaanitud.",
+    "audienceLabel": "Kellele",
+    "audience": "Täiskasvanutele.",
+    "languagesLabel": "Keeled",
+    "languages": "Etendus on laval kolmes keeleversioonis eri päevadel: eesti, soome ja inglise keeles. Iga etendus mängitakse ühes keeles – vali etendus keele järgi.",
+    "ticketsLabel": "Piletid",
+    "tickets": "Pileteid müüakse Lippu.fi keskkonnas.",
+    "ticketsLink": "Kõik etendused Lippu.fi lehel",
+    "contentLabel": "Sisuhoiatus",
+    "content": [
+      "Etendus käsitleb surma, vägivalda, kuritegevust, diskrimineerimist ja teise inimese ärakasutamist. Tekst sisaldab kohati solvavat keelekasutust ning viiteid seksuaalsele piilumisele.",
+      "Võimalikest tugevatest valgus- ja heliefektidest ning suitsu kasutamisest teavitatakse täpsemalt pärast tehnilise kujunduse valmimist."
+    ],
+    "accessLabel": "Ligipääsetavus",
+    "access": "Subtiitreid, kirjeldustõlget ega viipekeele tõlget ei ole kinnitatud. Ruumide ligipääsetavuse ja muude küsimuste kohta küsi Kultuurikeskus Caisast või tootjalt:"
+  },
+
+  "footer": {
+    "contactLabel": "Kontakt",
+    "followLabel": "Lingid",
+    "photos": "Fotod © {photographer}",
+    "privacy": "See veebileht ei kasuta küpsiseid ega jälgimist."
+  },
+
+  "notFound": {
+    "title": "Lehte ei leitud",
+    "back": "Avalehele"
+  }
+}

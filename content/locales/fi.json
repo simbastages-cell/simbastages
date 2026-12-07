@@ -1,0 +1,163 @@
+{
+  "_notes": [
+    "Finnish texts. hero.teaser and about.lead are the approved promotional texts: do not edit without approval.",
+    "about.more and background.paragraphs come from the Caisa marketing form (autumn 2026). In about.more the working title 'Aapiskukko' was changed to 'Maunon oma aapinen' to match the production title.",
+    "Inline markup: *text* = italic, [et:text] = text in another language (sets lang for screen readers)."
+  ],
+
+  "lang": "fi",
+  "locale": "fi_FI",
+  "code": "FI",
+  "name": "Suomi",
+  "inLang": { "et": "viroksi", "fi": "suomeksi", "en": "englanniksi" },
+
+  "meta": {
+    "title": "Maunon oma aapinen – Kulttuurikeskus Caisa 30.1.–7.2.2027",
+    "description": "Musta tragikomedia Andrus Kivirähkin näytelmän pohjalta. Simba Siim Maaten. Kulttuurikeskus Caisa, Helsinki 30.1.–7.2.2027 – viroksi, suomeksi ja englanniksi.",
+    "ogTitle": "Maunon oma aapinen – musta tragikomedia",
+    "ogImageAlt": "Maunon oma aapinen. Simba Siim Maaten Maunona aapinen kädessään. Kulttuurikeskus Caisa 30.1.–7.2.2027."
+  },
+
+  "ui": {
+    "skip": "Siirry sisältöön",
+    "langNav": "Kieli",
+    "langCurrent": "nykyinen kieli",
+    "headerTickets": "Liput",
+    "home": "Sivun alkuun"
+  },
+
+  "dates": {
+    "weekdays": ["sunnuntai", "maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai"],
+    "months": ["tammikuuta", "helmikuuta", "maaliskuuta", "huhtikuuta", "toukokuuta", "kesäkuuta", "heinäkuuta", "elokuuta", "syyskuuta", "lokakuuta", "marraskuuta", "joulukuuta"],
+    "monthsShort": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"],
+    "long": "{d}. {month} {y}",
+    "time": "klo {h}.{m}",
+    "short": "{d}.{mon}.",
+    "range": "{d1}.–{d2}.{mon}.",
+    "join": " ja "
+  },
+
+  "hero": {
+    "genre": "Musta tragikomedia",
+    "basedOn": "Perustuu Andrus Kivirähkin näytelmään *[et:Aabitsa kukk]*",
+    "teaser": "Mauno jäi luokalleen. Sitten yhteiskunnan katveeseen. Kunnes Pauli-setä keksi hänelle käyttöä.",
+    "dates": "30.1.–7.2.2027",
+    "venue": "Kulttuurikeskus Caisa, Helsinki",
+    "creditLabel": "Ohjaaja ja näyttelijä",
+    "cta": "Osta liput",
+    "languagesIntro": "Kolme kieliversiota eri päivinä",
+    "photoCredit": "Kuva: Kevin Buy",
+    "photoAlt": "Simba Siim Maaten Maunona hämärässä keittiössä valkoisessa verryttelytakissa. Hän pitelee sinistä aapista, jonka kannessa on kukko, ja vilkuilee epäluuloisesti sivulle."
+  },
+
+  "tickets": {
+    "letter": "A",
+    "heading": "Esitykset ja liput",
+    "intro": "Esitys nähdään kolmella kielellä eri päivinä. Valitse kieli ja päivä – osto tapahtuu Lippu.fi-palvelussa.",
+    "filterLegend": "Näytä esitykset kielen mukaan",
+    "all": "Kaikki",
+    "buy": "Osta liput",
+    "buyHidden": "{title}, {weekday} {date} {time}, Lippu.fi",
+    "premiere": "Suomen ensi-ilta",
+    "soldout": "Loppuunmyyty",
+    "cancelled": "Peruttu",
+    "past": "Esitys on jo nähty",
+    "sharedNote": "Liput myy Lippu.fi. Painike avaa sivun, jolla kaikki esitykset ovat myynnissä: valitse siellä sama päivä ja kellonaika. Lippu.fi:ssä esitys on nimellä ”{listing}”.",
+    "liveAll": "Näytetään kaikki {n} esitystä.",
+    "liveOne": "Näytetään {n} esitystä {lang}.",
+    "venueNote": "Kaikki esitykset: Kulttuurikeskus Caisa, Kaikukatu 4, Helsinki. Kesto noin 90 minuuttia."
+  },
+
+  "about": {
+    "letter": "B",
+    "heading": "Esityksestä",
+    "lead": "42-vuotiaalla Maunolla on aapinen, ikkuna maailmaan ja setä, johon hän luottaa. Andrus Kivirähkin näytelmään perustuva mustan huumorin sävyttämä tragikomedia ihmisestä, joka haluaa olla tarpeellinen.",
+    "question": "Mutta kenen tarinalle me oikeastaan nauramme?",
+    "moreLabel": "Lue pidempi kuvaus",
+    "more": [
+      "*Maunon oma aapinen / [et:Aabitsa kukk] / [en:ABC Book]* on tragikoominen teatteriesitys Maunosta. Mauno on 42-vuotias ihminen, jolla on oma koti, aapinen ja ikkuna maailmaan. Hän on käynyt koulua, tehnyt töitä ja yrittänyt elää niin kuin hänelle on opetettu. Silti hänelle ei tunnu löytyvän paikkaa yhteiskunnassa. Koulu jäi taakse, työ loppui ja isoäidin kuoltua Mauno jäi yksin.",
+      "Mutta Mauno ei ole onneton. Hänellä on se aapinen, jossa asiat selitetään yksinkertaisesti ja selkeästi. Hänellä on ikkuna, josta voi seurata naapuruston elämää. Ja ennen kaikkea hänellä on Pauli-setä, joka tietää, miten maailma toimii.",
+      "Pauli-setä antaa Maunolle tehtäviä. Mauno tarkkailee naapureitaan ja kertoo sedälle heidän menemisistään. Vihdoinkin hän on hyödyksi jollekulle. Köyhien täytyy auttaa toisiaan, niin Pauli-setä sanoo. Eikä Maunolla ole mitään syytä epäillä häntä.",
+      "Andrus Kivirähkin näytelmään *[et:Aabitsa kukk]* pohjautuva *Maunon oma aapinen* on mustan huumorin sävyttämä tragikomedia miehestä, joka on jäänyt aina luokalleen ja kadonnut yhteiskunnan järjestelmien katveeseen. Simba Siim Maatenin tulkinta tarkastelee näkymättömäksi jäämistä, ulkopuolisuutta ja hyväksytyksi tulemisen tarvetta myös kielen ja maahanmuuton näkökulmista.",
+      "Maunon kertomukset ovat huvittavia, välillä absurdeja ja vähitellen yhä synkempiä. Mutta kenen tarinalle me oikeastaan nauramme?",
+      "Ja mitä tapahtuu ihmiselle, jota kukaan ei huomaa, kunnes joku keksii hänelle käyttöä?"
+    ],
+    "gazeAlts": [
+      "Mauno katsoo ylös sivulle kesken puheen, suljettu aapinen kädessään.",
+      "Mauno katsoo suoraan kohti katsojaa, aapinen avoinna sylissään.",
+      "Mauno vilkaisee huolestuneena sivulle, aapinen sylissään."
+    ]
+  },
+
+  "background": {
+    "letter": "C",
+    "heading": "Miksi Mauno?",
+    "kicker": "Simba Siim Maaten",
+    "pullIndex": 2,
+    "paragraphs": [
+      "Olen kantanut Maunon tarinaa mukanani siitä lähtien, kun muutin pois Virosta.",
+      "Olen matkustanut yli 50 maassa, ja eri puolilla maailmaa olen kokenut yhä uudelleen, kuinka minut kohdataan usein ennakkokäsitysten kautta. Ihmisillä on jo jonkinlainen käsitys minusta ennen kuin he tietävät mitään taustastani, kokemuksistani tai siitä, kuka minä oikeastaan olen.",
+      "Olen yksi monista Maunoista.",
+      "Oma kaipuuni tulla ymmärretyksi sai minut palaamaan Andrus Kivirähkin *[et:Aabitsa kukk]* -näytelmään. Halusin tarkastella sitä uudelleen nykyhetkestä käsin, tuoda tarinan tähän päivään ja sovittaa sen omaan elinympäristööni Suomessa.",
+      "Minua kiinnostaa, miten ihminen voi jäädä yhteiskunnan järjestelmiltä huomaamatta ja miten helposti näemme toisissamme vain sen, mitä oletamme näkevämme. Maunon tarinassa on myös ristiriita, joka tuntuu erityisen tärkeältä: ihminen, jota yhteiskunta ei näe, voi tulla nähdyksi juuri sellaisen ihmisen toimesta, joka haluaa käyttää häntä hyväkseen.",
+      "Esityksen eri kieliversiot ovat osa tätä tutkimista. Kieli vaikuttaa siihen, millaisena ihminen näyttäytyy muille, millaisia oletuksia häneen liitetään ja kenen ääni tulee kuulluksi.",
+      "Kaipaan maailmaa, jossa meillä olisi enemmän aikaa kohdata toisemme. Aikaa kuunnella ennen kuin muodostamme käsityksemme. Aikaa nähdä toinen ihminen sellaisena kuin hän on, eikä sellaisena kuin kuvittelemme hänen olevan.",
+      "Toivon, että oppisimme näkemään toisemme todella. Ja samalla huomaamaan myös sen, mitä ympärillämme tapahtuu."
+    ],
+    "signature": "– Simba Siim Maaten"
+  },
+
+  "team": {
+    "letter": "D",
+    "heading": "Työryhmä",
+    "roles": {
+      "author": "Näytelmän kirjoittaja",
+      "director": "Ohjaaja ja näyttelijä",
+      "translatorFi": "Suomennos",
+      "translatorEn": "Englanninkielinen käännös",
+      "setDesigner": "Lavastaja",
+      "photographer": "Valokuvaaja",
+      "producer": "Tuottaja"
+    },
+    "production": "Tuotanto",
+    "partners": "Kumppanit",
+    "collaboration": "Yhteistyössä",
+    "collaborationText": "Helsingin kaupunki / Kulttuurikeskus Caisa"
+  },
+
+  "info": {
+    "letter": "E",
+    "heading": "Käytännön tiedot",
+    "venueLabel": "Paikka",
+    "directions": "Reittiohjeet (Google Maps)",
+    "venueSite": "Caisan verkkosivut",
+    "durationLabel": "Kesto",
+    "duration": "Noin 90 minuuttia. Väliaikaa ei ole suunniteltu.",
+    "audienceLabel": "Kenelle",
+    "audience": "Aikuisille.",
+    "languagesLabel": "Kielet",
+    "languages": "Esitys nähdään kolmena kieliversiona eri päivinä: viroksi, suomeksi ja englanniksi. Kukin esitys esitetään yhdellä kielellä – valitse esitys kielen mukaan.",
+    "ticketsLabel": "Liput",
+    "tickets": "Liput myydään Lippu.fi-palvelussa.",
+    "ticketsLink": "Kaikki esitykset Lippu.fi:ssä",
+    "contentLabel": "Sisältövaroitus",
+    "content": [
+      "Esityksessä käsitellään kuolemaa, väkivaltaa, rikollisuutta, syrjintää ja toisen ihmisen hyväksikäyttöä. Teksti sisältää ajoittain loukkaavaa kielenkäyttöä sekä viittauksia seksuaaliseen tirkistelyyn.",
+      "Mahdollisista voimakkaista valo- ja äänitehosteista sekä savun käytöstä tiedotetaan tarkemmin teknisen suunnittelun valmistuttua."
+    ],
+    "accessLabel": "Saavutettavuus",
+    "access": "Tekstitystä, kuvailutulkkausta tai viittomakielistä tulkkausta ei ole vahvistettu. Kysy tilan esteettömyydestä ja muista saavutettavuuteen liittyvistä asioista Kulttuurikeskus Caisasta tai tuotannolta:"
+  },
+
+  "footer": {
+    "contactLabel": "Yhteydenotot",
+    "followLabel": "Linkit",
+    "photos": "Valokuvat © {photographer}",
+    "privacy": "Tämä sivusto ei käytä evästeitä eikä seurantaa."
+  },
+
+  "notFound": {
+    "title": "Sivua ei löytynyt",
+    "back": "Etusivulle"
+  }
+}

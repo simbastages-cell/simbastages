@@ -1,0 +1,163 @@
+{
+  "_notes": [
+    "English texts. hero.teaser and about.lead are the approved promotional texts: do not edit without approval.",
+    "DRAFT TRANSLATIONS, need approval before launch: about.question, about.more and background.paragraphs were translated from the Finnish Caisa texts, because no English versions were supplied.",
+    "Inline markup: *text* = italic, [et:text] = text in another language (sets lang for screen readers)."
+  ],
+
+  "lang": "en",
+  "locale": "en_GB",
+  "code": "EN",
+  "name": "English",
+  "inLang": { "et": "in Estonian", "fi": "in Finnish", "en": "in English" },
+
+  "meta": {
+    "title": "ABC Book – Cultural Centre Caisa, 30 Jan – 7 Feb 2027",
+    "description": "A dark tragicomedy based on Andrus Kivirähk's play. Simba Siim Maaten. Cultural Centre Caisa, Helsinki, 30 January – 7 February 2027, in Estonian, Finnish and English.",
+    "ogTitle": "ABC Book – a dark tragicomedy",
+    "ogImageAlt": "ABC Book. Simba Siim Maaten as Mauno, holding an ABC book. Cultural Centre Caisa, 30 January – 7 February 2027."
+  },
+
+  "ui": {
+    "skip": "Skip to content",
+    "langNav": "Language",
+    "langCurrent": "current language",
+    "headerTickets": "Tickets",
+    "home": "Back to top"
+  },
+
+  "dates": {
+    "weekdays": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "monthsShort": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "long": "{d} {month} {y}",
+    "time": "{h}:{m}",
+    "short": "{d} {mon}",
+    "range": "{d1}–{d2} {mon}",
+    "join": " & "
+  },
+
+  "hero": {
+    "genre": "Dark tragicomedy",
+    "basedOn": "Based on the play *[et:Aabitsa kukk]* by Andrus Kivirähk",
+    "teaser": "Mauno has always been held back, and he is happy for it. He has his ABC Book and Uncle Paul, who found use for him.",
+    "dates": "30 January – 7 February 2027",
+    "venue": "Cultural Centre Caisa, Helsinki",
+    "creditLabel": "Director and performer",
+    "cta": "Buy tickets",
+    "languagesIntro": "Three language versions, on different dates",
+    "photoCredit": "Photo: Kevin Buy",
+    "photoAlt": "Simba Siim Maaten as Mauno in a dim kitchen, wearing a white tracksuit jacket. He holds a blue ABC book with a rooster on the cover and glances suspiciously to the side."
+  },
+
+  "tickets": {
+    "letter": "A",
+    "heading": "Performances & tickets",
+    "intro": "The play is performed in three languages on different dates. Choose a language and a date; tickets are bought on Lippu.fi.",
+    "filterLegend": "Show performances by language",
+    "all": "All",
+    "buy": "Buy tickets",
+    "buyHidden": "{title}, {weekday} {date}, {time}, Lippu.fi",
+    "premiere": "Premiere in Finland",
+    "soldout": "Sold out",
+    "cancelled": "Cancelled",
+    "past": "This performance has taken place",
+    "sharedNote": "Tickets are sold by Lippu.fi. The button opens the page where all performances are on sale: choose the same date and time there. On Lippu.fi the production is listed as “{listing}”.",
+    "liveAll": "Showing all {n} performances.",
+    "liveOne": "Showing {n} performances {lang}.",
+    "venueNote": "All performances: Cultural Centre Caisa, Kaikukatu 4, Helsinki. Running time about 90 minutes."
+  },
+
+  "about": {
+    "letter": "B",
+    "heading": "About the performance",
+    "lead": "At 42, Mauno has his ABC Book, a window on the world, and an uncle he trusts. A darkly comic solo performance based on Andrus Kivirähk's play, about a man who needs to belong.",
+    "question": "But whose story are we really laughing at?",
+    "moreLabel": "Read the longer description",
+    "more": [
+      "*[et:Aabitsa kukk] / [fi:Maunon oma aapinen] / ABC Book* is a tragicomic theatre performance about Mauno. Mauno is 42. He has a home of his own, an ABC book and a window on the world. He has been to school, he has worked, and he has tried to live the way he was taught. Yet there never seems to be a place for him in society. School was left behind, the work came to an end, and when his grandmother died, Mauno was left alone.",
+      "But Mauno is not unhappy. He has his ABC book, where things are explained simply and clearly. He has a window from which he can follow the life of the neighbourhood. And above all, he has Uncle Paul, who knows how the world works.",
+      "Uncle Paul gives Mauno tasks. Mauno keeps an eye on his neighbours and tells his uncle about their comings and goings. At last he is useful to someone. The poor must help each other, Uncle Paul says. And Mauno has no reason to doubt him.",
+      "Based on Andrus Kivirähk's play *[et:Aabitsa kukk]*, *ABC Book* is a darkly humorous tragicomedy about a man who has always been held back and who has vanished into the blind spots of society's systems. Simba Siim Maaten's interpretation explores invisibility, exclusion and the need to be accepted, also from the perspectives of language and migration.",
+      "Mauno's stories are funny, at times absurd, and gradually darker and darker. But whose story are we really laughing at?",
+      "And what happens to a person nobody notices, until someone finds a use for him?"
+    ],
+    "gazeAlts": [
+      "Mauno looks up and away mid-sentence, holding the closed ABC book.",
+      "Mauno looks straight at the viewer, the ABC book open on his lap.",
+      "Mauno glances to the side, worried, the ABC book on his lap."
+    ]
+  },
+
+  "background": {
+    "letter": "C",
+    "heading": "Why Mauno?",
+    "kicker": "Simba Siim Maaten",
+    "pullIndex": 2,
+    "paragraphs": [
+      "I have carried Mauno's story with me ever since I moved away from Estonia.",
+      "I have travelled in more than 50 countries, and all over the world I have experienced, again and again, how people often meet me through their preconceptions. They already have some idea of me before they know anything about my background, my experiences, or who I really am.",
+      "I am one of many Maunos.",
+      "My own longing to be understood brought me back to Andrus Kivirähk's play *[et:Aabitsa kukk]*. I wanted to look at it again from where we are now, bring the story into the present day and adapt it to my own surroundings in Finland.",
+      "I am interested in how a person can go unnoticed by society's systems, and how easily we see in each other only what we expect to see. Mauno's story also holds a contradiction that feels especially important: a person whom society does not see may be seen precisely by someone who wants to exploit him.",
+      "The different language versions of the performance are part of this exploration. Language affects how a person appears to others, what assumptions are attached to them, and whose voice is heard.",
+      "I long for a world where we would have more time to meet one another. Time to listen before we form our opinions. Time to see another person as they are, not as we imagine them to be.",
+      "I hope we can learn to truly see each other. And, at the same time, to notice what is happening around us."
+    ],
+    "signature": "– Simba Siim Maaten"
+  },
+
+  "team": {
+    "letter": "D",
+    "heading": "Artistic team",
+    "roles": {
+      "author": "Original play",
+      "director": "Director and performer",
+      "translatorFi": "Finnish translation",
+      "translatorEn": "English translation",
+      "setDesigner": "Set design",
+      "photographer": "Photography",
+      "producer": "Producer"
+    },
+    "production": "Production",
+    "partners": "Partners",
+    "collaboration": "In collaboration with",
+    "collaborationText": "City of Helsinki / Cultural Centre Caisa"
+  },
+
+  "info": {
+    "letter": "E",
+    "heading": "Practical information",
+    "venueLabel": "Venue",
+    "directions": "Directions (Google Maps)",
+    "venueSite": "Caisa website",
+    "durationLabel": "Running time",
+    "duration": "About 90 minutes. No intermission is planned.",
+    "audienceLabel": "Audience",
+    "audience": "For adults.",
+    "languagesLabel": "Languages",
+    "languages": "The play is performed in three language versions on different dates: Estonian, Finnish and English. Each performance is in one language, so choose your performance by language.",
+    "ticketsLabel": "Tickets",
+    "tickets": "Tickets are sold through Lippu.fi.",
+    "ticketsLink": "All performances on Lippu.fi",
+    "contentLabel": "Content notice",
+    "content": [
+      "The performance deals with death, violence, crime, discrimination and the exploitation of another person. The text contains occasional offensive language and references to sexual voyeurism.",
+      "Information about any strong light or sound effects and the use of smoke will be published once the technical design is complete."
+    ],
+    "accessLabel": "Accessibility",
+    "access": "Surtitles, audio description and sign-language interpretation have not been confirmed. For questions about access to the venue or other accessibility needs, contact Cultural Centre Caisa or the production:"
+  },
+
+  "footer": {
+    "contactLabel": "Contact",
+    "followLabel": "Links",
+    "photos": "Photos © {photographer}",
+    "privacy": "This site uses no cookies and no tracking."
+  },
+
+  "notFound": {
+    "title": "Page not found",
+    "back": "Go to the home page"
+  }
+}

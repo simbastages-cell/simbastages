@@ -1,0 +1,68 @@
+{
+  "_readme": "Shared settings for all three languages. Text that differs per language lives in content/locales/*.json; performances live in content/events.json. After editing, run `npm run build`.",
+
+  "siteUrl": "https://simbastages-cell.github.io/simbastages",
+  "_siteUrl_help": "The public address of the site, without a trailing slash. Used for canonical links, hreflang, Open Graph and structured data. Can be overridden at build time with the SITE_URL environment variable (the GitHub Pages workflow does this automatically).",
+
+  "defaultLang": "fi",
+  "languages": ["et", "fi", "en"],
+  "xDefaultLang": "en",
+
+  "tickets": {
+    "provider": "Lippu.fi",
+    "sharedUrl": "https://www.lippu.fi/artist/kulttuurikeskus-caisa/aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-4284736/",
+    "listingTitle": "Aapiskukko / Aabitsa kukk / ABC Book (Maunon aapinen)",
+    "_help": "sharedUrl is the official Lippu.fi page that lists every performance. Each performance in events.json uses it unless that performance has its own verified ticketUrl."
+  },
+
+  "productions": {
+    "et": { "title": "Aabitsa kukk", "logo": ["Aabitsa k", "u", "kk"] },
+    "fi": { "title": "Maunon oma aapinen", "logo": ["Maunon oma ", "A", "apinen"] },
+    "en": { "title": "ABC Book", "logo": ["ABC B", "o", "ok"] },
+    "_help": "logo splits each title into [before, red letter, after], as on the posters."
+  },
+
+  "durationMinutes": 90,
+  "timezoneOffset": "+02:00",
+  "_timezone_help": "Europe/Helsinki is UTC+02:00 in January and February (no daylight saving time). Change only if performances move into summer time (+03:00).",
+
+  "venue": {
+    "name": "Kulttuurikeskus Caisa",
+    "streetAddress": "Kaikukatu 4",
+    "postalCode": "00530",
+    "locality": "Helsinki",
+    "country": "FI",
+    "website": "https://www.caisa.fi/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kulttuurikeskus%20Caisa%2C%20Kaikukatu%204%2C%2000530%20Helsinki"
+  },
+
+  "people": {
+    "author": "Andrus Kivirähk",
+    "director": "Simba Siim Maaten",
+    "translatorFi": "Simba Siim Maaten",
+    "translatorEn": "Mario Pulver",
+    "setDesigner": "Anna Papinsaari",
+    "photographer": "Kevin Buy",
+    "producer": "Kirsi Äyräs"
+  },
+
+  "production": ["Turu Teater", "Varsinais-Suomen Viro-keskus ry"],
+  "partners": ["Varsinais-Suomen Viro-keskus ry", "Turun Teatterisäätiö"],
+  "_partners_help": "As shown in the logo row of the official poster. The 'in collaboration with' line (City of Helsinki / Caisa) is written in each locale file.",
+
+  "contact": {
+    "email": "turuteater@gmail.com"
+  },
+
+  "links": [
+    { "label": "maaten.org", "url": "https://www.maaten.org/" },
+    { "label": "Facebook: Turu Teater", "url": "https://www.facebook.com/turuteater" },
+    { "label": "Instagram: @simba.stages", "url": "https://www.instagram.com/simba.stages/" },
+    { "label": "viro-keskus.fi", "url": "https://www.viro-keskus.fi/" }
+  ],
+
+  "images": {
+    "hero": { "focus": "48% 30%" },
+    "og": { "width": 1200, "height": 630 }
+  }
+}

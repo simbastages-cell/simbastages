@@ -1,0 +1,17 @@
+{
+  "_readme": [
+    "All performances, in date order. This is the only place dates are kept: the performance list, the hero language links, the structured data (JSON-LD) and the 'past performance' labels are all generated from it.",
+    "date: YYYY-MM-DD   time: HH:MM (Helsinki time)   lang: et | fi | en",
+    "premiere: true shows the premiere label.",
+    "ticketUrl: leave null to use the shared Lippu.fi page from site.json. Paste a performance's own Lippu.fi event URL here only once you have checked that it is the right date.",
+    "status: scheduled | soldout | cancelled. Set soldout or cancelled only when Lippu.fi or the producer has confirmed it."
+  ],
+  "performances": [
+    { "id": "2027-01-30-et", "date": "2027-01-30", "time": "18:00", "lang": "et", "premiere": true,  "ticketUrl": null, "status": "scheduled" },
+    { "id": "2027-02-03-et", "date": "2027-02-03", "time": "19:00", "lang": "et", "premiere": false, "ticketUrl": null, "status": "scheduled" },
+    { "id": "2027-02-04-fi", "date": "2027-02-04", "time": "19:00", "lang": "fi", "premiere": false, "ticketUrl": null, "status": "scheduled" },
+    { "id": "2027-02-05-fi", "date": "2027-02-05", "time": "19:00", "lang": "fi", "premiere": false, "ticketUrl": null, "status": "scheduled" },
+    { "id": "2027-02-06-en", "date": "2027-02-06", "time": "18:00", "lang": "en", "premiere": false, "ticketUrl": null, "status": "scheduled" },
+    { "id": "2027-02-07-en", "date": "2027-02-07", "time": "15:00", "lang": "en", "premiere": false, "ticketUrl": null, "status": "scheduled" }
+  ]
+}
