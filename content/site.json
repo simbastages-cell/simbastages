@@ -1,8 +1,8 @@
 {
   "_readme": "Shared settings for all three languages. Text that differs per language lives in content/locales/*.json; performances live in content/events.json. After editing, run `npm run build`.",
 
-  "siteUrl": "https://simbastages-cell.github.io/simbastages",
-  "_siteUrl_help": "The public address of the site, without a trailing slash. Used for canonical links, hreflang, Open Graph and structured data. Can be overridden at build time with the SITE_URL environment variable (the GitHub Pages workflow does this automatically).",
+  "siteUrl": "https://www.maunonomaaapinen.com",
+  "_siteUrl_help": "The public address of the site, without a trailing slash. Used for canonical links, hreflang, Open Graph and structured data. Can be overridden at build time with the SITE_URL environment variable (the GitHub Pages workflow does this automatically). For hosting on Hostinger, keep this as the real domain.",
 
   "defaultLang": "fi",
   "languages": ["et", "fi", "en"],

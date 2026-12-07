@@ -129,9 +129,26 @@ The site is plain static files in `dist/`, so any static host works. Set the pub
 either edit `siteUrl` in `content/site.json`, or set the `SITE_URL` environment variable when building.
 The base path is derived from it, so `https://example.org/abc/` also works.
 
+**Hostinger web hosting (www.maunonomaaapinen.com):** `siteUrl` is already set to
+`https://www.maunonomaaapinen.com`. The build also writes `dist/.htaccess`, which forces HTTPS, redirects
+the bare domain to `www`, and sets the 404 page, compression and caching.
+
+1. In hPanel, open the website for the domain → Security → SSL, and install the free SSL certificate. Do this before step 3.
+2. Run `npm run build`.
+3. In hPanel, open File Manager → `public_html`. Remove Hostinger's default page (`default.php` or `index.php`).
+   Upload **the contents** of `dist/`, including the hidden `.htaccess` file, so that `public_html/index.html`,
+   `public_html/fi/`, `public_html/assets/` and so on exist. Uploading a zip and using Extract in File Manager is quickest.
+4. Open https://www.maunonomaaapinen.com/, /et/, /fi/ and /en/, then run the Facebook Sharing Debugger on each page.
+
+For later updates, repeat steps 2–3. Overwrite the files, and delete anything you removed from the site.
+
 **GitHub Pages (workflow included):** in the repository, go to Settings → Pages → Source and choose
 "GitHub Actions". Every push to `main` then builds and publishes the site
-(`.github/workflows/pages.yml`). The address is picked up automatically, including a custom domain.
+(`.github/workflows/pages.yml`). The address is picked up automatically, including a custom domain. To serve it at
+www.maunonomaaapinen.com with Hostinger as DNS only, add these records in hPanel → Domains → DNS records:
+`CNAME www → simbastages-cell.github.io`, and for the bare domain `A @ → 185.199.108.153`, `185.199.109.153`,
+`185.199.110.153`, `185.199.111.153` (remove Hostinger's existing `A @` and `CNAME www` records first). Then set the
+custom domain `www.maunonomaaapinen.com` in Settings → Pages and tick "Enforce HTTPS".
 GitHub Pages on a private repository requires a paid GitHub plan.
 
 **Netlify / Cloudflare Pages:** build command `npm run build`, output directory `dist`,
