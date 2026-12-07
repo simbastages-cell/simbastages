@@ -47,7 +47,7 @@
     "cta": "Osta liput",
     "languagesIntro": "Kolme kieliversiota eri päivinä",
     "photoCredit": "Kuva: Kevin Buy",
-    "photoAlt": "Simba Siim Maaten Maunona hämärässä keittiössä valkoisessa verryttelytakissa. Hän pitelee sinistä aapista, jonka kannessa on kukko, ja vilkuilee epäluuloisesti sivulle."
+    "photoAlt": "Simba Siim Maaten Maunona istuu hämärän keittiön työtasolla valkoisessa verryttelyasussa. Hän pitelee sinistä aapista, jonka kannessa on kukko, ja vilkuilee epäluuloisesti sivulle."
   },
 
   "tickets": {
@@ -83,7 +83,7 @@
       "Ja mitä tapahtuu ihmiselle, jota kukaan ei huomaa, kunnes joku keksii hänelle käyttöä?"
     ],
     "gazeAlts": [
-      "Mauno katsoo ylös sivulle kesken puheen, suljettu aapinen kädessään.",
+      "Mauno katsoo ylös sivulle kesken puheen, aapinen kädessään.",
       "Mauno katsoo suoraan kohti katsojaa, aapinen avoinna sylissään.",
       "Mauno vilkaisee huolestuneena sivulle, aapinen sylissään."
     ]

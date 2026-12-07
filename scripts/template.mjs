@@ -85,7 +85,9 @@ function jsonLd({ site, events, loc, pageUrl, siteUrl, base }) {
 }
 
 export function renderPage(ctx) {
-  const { site, events, loc, locales, lang, isRoot, base, siteUrl, manifest, css, jsUrl, year } = ctx;
+  const { site, events, loc, locales, lang, base, siteUrl, manifest, css, jsUrl, year } = ctx;
+  const langHref = ctx.langHref || ((l) => `${base}${l}/`);
+  const fontUrl = ctx.fontUrl || ((f) => `${base}assets/fonts/${f}`);
   const prod = site.productions[lang];
   const pageUrl = `${siteUrl}/${lang}/`;
   const langs = site.languages;
@@ -109,7 +111,7 @@ export function renderPage(ctx) {
     .map((l) => {
       const L = locales[l];
       const cur = l === lang;
-      return `<li><a href="${base}${l}/" hreflang="${l}" lang="${l}" data-lang-link${cur ? ' aria-current="true"' : ''}>${L.code}<span class="vh"> – ${esc(L.name)}${cur ? `, ${esc(loc.ui.langCurrent)}` : ''}</span></a></li>`;
+      return `<li><a href="${langHref(l)}" hreflang="${l}" lang="${l}" data-lang-link${cur ? ' aria-current="true"' : ''}>${L.code}<span class="vh"> – ${esc(L.name)}${cur ? `, ${esc(loc.ui.langCurrent)}` : ''}</span></a></li>`;
     })
     .join('');
 
@@ -239,8 +241,8 @@ export function renderPage(ctx) {
   <link rel="icon" href="${base}assets/icons/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="${base}assets/icons/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="${base}assets/icons/apple-touch-icon.png">
-  <link rel="preload" href="${base}assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="${base}assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="${fontUrl('source-serif-4-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="${fontUrl('source-sans-3-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>${ctx.noindex ? '\n  <meta name="robots" content="noindex">' : ''}
   <style>${css}</style>
   <script type="application/ld+json">${jsonLd({ site, events, loc, pageUrl, siteUrl, base })}</script>
   <script src="${jsUrl}" defer></script>

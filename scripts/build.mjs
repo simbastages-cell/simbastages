@@ -2,6 +2,8 @@
 // Builds the static site into dist/ from content/ and src/. No dependencies.
 //   node scripts/build.mjs            (or: npm run build)
 //   SITE_URL=https://example.org node scripts/build.mjs
+//   node scripts/build.mjs --preview   → dist-preview/: flat files (index.html, et.html, fi.html,
+//                                        en.html) with relative links, for a private preview link
 import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -11,7 +13,8 @@ import { renderPage } from './template.mjs';
 import { esc } from './lib.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = join(ROOT, 'dist');
+const PREVIEW = process.argv.includes('--preview');
+const OUT = join(ROOT, PREVIEW ? 'dist-preview' : 'dist');
 const readJson = async (p) => JSON.parse(await readFile(join(ROOT, p), 'utf8'));
 
 const site = await readJson('content/site.json');
@@ -22,7 +25,12 @@ const manifest = await readJson('src/assets/img/manifest.json');
 
 // ---------- settings ----------
 const siteUrl = (process.env.SITE_URL || site.siteUrl).replace(/\/+$/, '');
-const base = (new URL(siteUrl + '/').pathname).replace(/\/+$/, '') + '/';
+const base = PREVIEW ? './' : (new URL(siteUrl + '/').pathname).replace(/\/+$/, '') + '/';
+// Fonts: self-hosted on the real site; the preview loads the identical files from jsDelivr.
+const fontUrl = PREVIEW
+  ? (f) => `https://cdn.jsdelivr.net/npm/@fontsource-variable/${f.startsWith('source-serif-4') ? 'source-serif-4' : 'source-sans-3'}@5.3.2/files/${f}`
+  : (f) => `${base}assets/fonts/${f}`;
+const langHref = PREVIEW ? (l) => `${l}.html` : (l) => `${base}${l}/`;
 const year = new Date().getFullYear();
 
 // ---------- validation ----------
@@ -58,7 +66,7 @@ if (problems.length) {
 // ---------- assets ----------
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
-for (const dir of ['fonts', 'img', 'og', 'icons']) {
+for (const dir of PREVIEW ? ['img', 'icons'] : ['fonts', 'img', 'og', 'icons']) {
   if (existsSync(join(ROOT, 'src/assets', dir))) {
     await cp(join(ROOT, 'src/assets', dir), join(OUT, 'assets', dir), { recursive: true });
   }
@@ -71,6 +79,7 @@ await writeFile(join(OUT, 'assets/main.js'), js);
 const jsUrl = `${base}assets/main.js?v=${jsHash}`;
 
 const css = (await readFile(join(ROOT, 'src/styles.css'), 'utf8'))
+  .replace(/\{\{BASE\}\}assets\/fonts\/([\w.-]+)/g, (m, f) => fontUrl(f))
   .replaceAll('{{BASE}}', base)
   .replace(/\/\*[\s\S]*?\*\//g, '')
   .replace(/\s+/g, ' ')
@@ -79,7 +88,15 @@ const css = (await readFile(join(ROOT, 'src/styles.css'), 'utf8'))
   .trim();
 
 // ---------- pages ----------
-const ctx = { site, events, locales, base, siteUrl, manifest, css, jsUrl, year };
+const ctx = { site, events, locales, base, siteUrl, manifest, css, jsUrl, year, fontUrl, langHref, noindex: PREVIEW };
+if (PREVIEW) {
+  for (const lang of site.languages) {
+    await writeFile(join(OUT, `${lang}.html`), renderPage({ ...ctx, lang, loc: locales[lang] }));
+  }
+  await writeFile(join(OUT, 'index.html'), renderPage({ ...ctx, lang: site.defaultLang, loc: locales[site.defaultLang] }));
+  console.log(`Built preview into dist-preview/ (${site.languages.map((l) => l + '.html').join(', ')}, index.html)`);
+  process.exit(0);
+}
 for (const lang of site.languages) {
   const html = renderPage({ ...ctx, lang, loc: locales[lang] });
   await mkdir(join(OUT, lang), { recursive: true });
@@ -88,7 +105,7 @@ for (const lang of site.languages) {
 // The root address opens the default language; its canonical URL points to /fi/.
 await writeFile(
   join(OUT, 'index.html'),
-  renderPage({ ...ctx, lang: site.defaultLang, loc: locales[site.defaultLang], isRoot: true })
+  renderPage({ ...ctx, lang: site.defaultLang, loc: locales[site.defaultLang] })
 );
 
 // ---------- 404 ----------

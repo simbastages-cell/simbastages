@@ -62,7 +62,7 @@
   ],
 
   "images": {
-    "hero": { "focus": "48% 30%" },
+    "hero": { "focus": "50% 28%", "_help": "Focus point used in src/styles.css (.hero__img) and scripts/og.mjs" },
     "og": { "width": 1200, "height": 630 }
   }
 }

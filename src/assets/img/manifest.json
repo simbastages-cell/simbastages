@@ -1,6 +1,6 @@
 {
-  "hero": { "width": 1362, "height": 1305, "widths": [480,720,960,1280,1362] },
-  "gaze-1": { "width": 381, "height": 1005, "widths": [260,381] },
-  "gaze-2": { "width": 382, "height": 1005, "widths": [260,382] },
-  "gaze-3": { "width": 382, "height": 1005, "widths": [260,382] }
+  "hero": { "width": 853, "height": 1280, "widths": [480,720,853] },
+  "gaze-1": { "width": 640, "height": 1280, "widths": [260,400,600,640] },
+  "gaze-2": { "width": 640, "height": 1280, "widths": [260,400,600,640] },
+  "gaze-3": { "width": 640, "height": 1280, "widths": [260,400,600,640] }
 }

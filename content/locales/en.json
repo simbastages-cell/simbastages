@@ -47,7 +47,7 @@
     "cta": "Buy tickets",
     "languagesIntro": "Three language versions, on different dates",
     "photoCredit": "Photo: Kevin Buy",
-    "photoAlt": "Simba Siim Maaten as Mauno in a dim kitchen, wearing a white tracksuit jacket. He holds a blue ABC book with a rooster on the cover and glances suspiciously to the side."
+    "photoAlt": "Simba Siim Maaten as Mauno, sitting on the counter in a dim kitchen in a white tracksuit. He holds a blue ABC book with a rooster on the cover and glances suspiciously to the side."
   },
 
   "tickets": {
@@ -83,7 +83,7 @@
       "And what happens to a person nobody notices, until someone finds a use for him?"
     ],
     "gazeAlts": [
-      "Mauno looks up and away mid-sentence, holding the closed ABC book.",
+      "Mauno looks up and away mid-sentence, holding the ABC book.",
       "Mauno looks straight at the viewer, the ABC book open on his lap.",
       "Mauno glances to the side, worried, the ABC book on his lap."
     ]

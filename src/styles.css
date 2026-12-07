@@ -242,9 +242,9 @@ main:focus, .perf-group:focus { outline: none; }
 .hero__photo { position: relative; background: #2a2622; overflow: hidden; }
 .hero__img {
   width: 100%;
-  aspect-ratio: 1362 / 1305;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: 48% 30%;
+  object-position: 50% 28%; /* keeps Mauno's face and the ABC book in frame */
 }
 /* a thin inner frame: the photo seen as through a window */
 .hero__photo::after {
@@ -538,7 +538,7 @@ main:focus, .perf-group:focus { outline: none; }
   padding: clamp(4px, 0.8vw, 8px);
   background: var(--ink);
 }
-.gazes__img { width: 100%; aspect-ratio: 382 / 1005; object-fit: cover; }
+.gazes__img { width: 100%; aspect-ratio: 1 / 2; object-fit: cover; }
 .question {
   font: italic 400 clamp(1.375rem, 3.4vw, 1.75rem)/1.3 var(--serif);
   max-width: 26rem;

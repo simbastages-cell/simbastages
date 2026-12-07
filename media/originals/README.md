@@ -2,24 +2,22 @@
 
 Photography: **Kevin Buy**. All rights reserved by the photographer; used for marketing the production.
 
-| File | Used for | Current file |
+`kevin-buy/` holds the six photos as they were sent (853 × 1280 px). The files the site uses are made from them:
+
+| File | Used for | Made from |
 |---|---|---|
-| `hero.jpg` | Hero image, social cards, structured data | **Interim:** 1362 × 1305 px, cut from the A4 poster (`Maunon oma Aapinen`) |
-| `gaze-1.jpg` | "About" triptych, left | **Interim:** 381 × 1005 px, cut from the wide Estonian banner |
-| `gaze-2.jpg` | "About" triptych, centre | **Interim:** 382 × 1005 px, cut from the wide Estonian banner |
-| `gaze-3.jpg` | "About" triptych, right | **Interim:** 382 × 1005 px, cut from the wide Estonian banner |
+| `hero.jpg` | Hero image, social cards, structured data | `kevin-buy/…_1.jpg`, uncropped |
+| `gaze-1.jpg` | "About" triptych, left | `kevin-buy/…_4.jpg`, cropped to 640 × 1280 |
+| `gaze-2.jpg` | "About" triptych, centre | `kevin-buy/…_5.jpg`, cropped to 640 × 1280 |
+| `gaze-3.jpg` | "About" triptych, right | `kevin-buy/…_6.jpg`, cropped to 640 × 1280 |
 
-These are real production photos, but they were cut out of the poster files
-and are lower resolution than the originals. Replace them with Kevin Buy's original
-files before launch. Keep the same file names (`.jpg`, `.png`, `.tif` or `.webp` all work).
+The copies arrived at 853 × 1280 px, which looks good on phones and slightly soft on large
+high-resolution screens. If you have the full-size files from Kevin Buy, replace these with the
+same names (`.jpg`, `.png`, `.tif` or `.webp` all work).
 
-Recommended sizes:
-
-- `hero`: at least 2000 px wide, roughly square or slightly landscape. Keep Mauno's face in
-  the upper half and the ABC book in view. The site crops with `object-fit: cover`; the
-  focus point is `48% 30%` (see `.hero__img` in `src/styles.css`).
-- `gaze-1…3`: tall portrait crops, at least 800 px wide, about 382:1005 (≈ 3:8). The three
-  should share a horizon line, like panes of one window.
+- `hero`: Mauno's face and the ABC book should stay in frame. The site crops with `object-fit: cover`;
+  the focus point is `50% 28%` (`.hero__img` in `src/styles.css`, and `scripts/og.mjs`).
+- `gaze-1…3`: tall crops, 1:2, ideally at least 800 px wide.
 
 Then run:
 

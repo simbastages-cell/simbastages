@@ -24,6 +24,10 @@ npm run dev        # builds, then serves dist/ at http://localhost:8080/simbasta
 npm run check      # browser tests of the brief's scenarios + accessibility (needs Playwright)
 ```
 
+```bash
+node scripts/build.mjs --preview   # dist-preview/: flat copy with relative links, for a private preview link
+```
+
 ## Where things live
 
 ```

@@ -39,9 +39,11 @@
       setTimeout(function () { status.textContent = text; }, 60);
     }
     if (opts.updateUrl !== false && window.history && history.replaceState) {
-      var url = new URL(location.href);
-      if (value === 'all') url.searchParams.delete('filter'); else url.searchParams.set('filter', value);
-      history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      try {
+        var url = new URL(location.href);
+        if (value === 'all') url.searchParams.delete('filter'); else url.searchParams.set('filter', value);
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      } catch (e) {}
     }
   }
 

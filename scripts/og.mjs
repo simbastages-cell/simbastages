@@ -48,7 +48,7 @@ const card = (lang, loc) => {
   .v{font:600 21px/1.3 N;margin-top:4px}
   .langs{font:600 17px/1.3 N;letter-spacing:.1em;text-transform:uppercase;margin-top:8px;color:#3d5e5a}
   .p{position:relative;overflow:hidden;background:#2a2622}
-  .p img{width:100%;height:100%;object-fit:cover;object-position:48% 30%}
+  .p img{width:100%;height:100%;object-fit:cover;object-position:50% 24%}
   .p:after{content:"";position:absolute;inset:16px;border:1px solid rgba(248,239,222,.35)}
   </style></head><body>
   <div class="l">
