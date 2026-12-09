@@ -148,12 +148,14 @@ For later updates, repeat steps 2–3. Overwrite the files, and delete anything 
 
 **GitHub Pages (workflow included):** in the repository, go to Settings → Pages → Source and choose
 "GitHub Actions". Every push to `main` then builds and publishes the site
-(`.github/workflows/pages.yml`). The address is picked up automatically, including a custom domain. To serve it at
+(`.github/workflows/pages.yml`). The address comes from `siteUrl` in `content/site.json` (a repository variable
+`SITE_URL` overrides it). To serve it at
 www.maunonomaaapinen.com with Hostinger as DNS only, add these records in hPanel → Domains → DNS records:
 `CNAME www → simbastages-cell.github.io`, and for the bare domain `A @ → 185.199.108.153`, `185.199.109.153`,
 `185.199.110.153`, `185.199.111.153` (remove Hostinger's existing `A @` and `CNAME www` records first). Then set the
 custom domain `www.maunonomaaapinen.com` in Settings → Pages and tick "Enforce HTTPS".
 GitHub Pages on a private repository requires a paid GitHub plan.
+Step-by-step instructions in Estonian, also for editing texts in the browser: [docs/JUHEND.md](docs/JUHEND.md).
 
 **Netlify / Cloudflare Pages:** build command `npm run build`, output directory `dist`,
 environment variable `SITE_URL=https://your-domain`.
