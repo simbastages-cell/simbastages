@@ -1,6 +1,6 @@
 {
   "_notes": [
-    "Finnish texts. hero.teaser and about.lead are the approved promotional texts: do not edit without approval.",
+    "Finnish texts. hero.teaser and about.lead are the approved promotional texts: do not edit without approval. hero.teaser simplified at the producer's request (Dec 2026).",
     "about.more and background.paragraphs come from the Caisa marketing form (autumn 2026). In about.more the working title 'Aapiskukko' was changed to 'Maunon oma aapinen' to match the production title.",
     "Inline markup: *text* = italic, [et:text] = text in another language (sets lang for screen readers)."
   ],
@@ -40,7 +40,7 @@
   "hero": {
     "genre": "Tragikoominen monologi",
     "basedOn": "Perustuu Andrus Kivirähkin näytelmään *[et:Aabitsa kukk]*",
-    "teaser": "Mauno jäi luokalleen. Sitten yhteiskunnan katveeseen. Kunnes Pauli-setä keksi hänelle käyttöä.",
+    "teaser": "Luokalleen jäänyt, näkymätön ja ulkopuolinen. Kunnes Pauli-setä saa idean.",
     "dates": "30.1.–7.2.2027",
     "venue": "Kulttuurikeskus Caisa, Helsinki",
     "creditLabel": "Ohjaaja ja näyttelijä",
@@ -132,7 +132,7 @@
     "directions": "Reittiohjeet (Google Maps)",
     "venueSite": "Caisan verkkosivut",
     "durationLabel": "Kesto",
-    "duration": "Noin 90 minuuttia. Väliaikaa ei ole suunniteltu.",
+    "duration": "Noin 90 minuuttia. Ei väliaikaa.",
     "audienceLabel": "Kenelle",
     "audience": "Aikuisille.",
     "languagesLabel": "Kielet",
