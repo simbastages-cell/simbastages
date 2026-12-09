@@ -10,13 +10,18 @@ Kui GitHubis midagi muudad, uueneb leht umbes 2 minutiga ise.
 
 1. Ava https://github.com/simbastages-cell/simbastages ja logi sisse.
 2. Kliki ülemisel ribal **Settings** (hammasratas).
-3. Kliki vasakus menüüs **Pages**.
-4. Lõigus **Build and deployment** vali **Source** alt **GitHub Actions**.
-5. Kirjuta lahtrisse **Custom domain** `www.maunonomaaapinen.com` ja vajuta **Save**.
+3. Vaata kõigepealt lõiku **Default branch** (leht **General**). Kui seal on midagi muud kui `main`,
+   kliki selle kõrval kahe noolega nuppu, vali `main` ja kinnita.
+4. Kliki vasakus menüüs **Pages**.
+5. Lõigus **Build and deployment** vali **Source** alt **GitHub Actions**.
+6. Kirjuta lahtrisse **Custom domain** `www.maunonomaaapinen.com` ja vajuta **Save**.
    GitHub võib alguses näidata punast teadet „DNS check unsuccessful“. See on normaalne ja kaob,
    kui Hostingeri osa on tehtud ja jõustunud.
-6. Kliki vasakus menüüs **General**. Kui lõigus **Default branch** on midagi muud kui `main`,
-   kliki selle kõrval kahe noolega nuppu, vali `main` ja kinnita.
+
+Kui vahekaardil **Actions** on punane rist ja teade
+„Branch "main" is not allowed to deploy to github-pages due to environment protection rules“:
+**Settings → Environments → github-pages → Add deployment branch or tag rule**, vali **Branch**,
+kirjuta `main` ja vajuta **Add rule**. Siis vajuta vahekaardil **Actions** viimase katse juures **Re-run jobs**.
 
 ### 2. Hostinger: suuna aadress GitHubi
 
